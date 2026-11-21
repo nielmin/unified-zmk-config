@@ -22,7 +22,7 @@ layers:
   - DOWN
   - UP
   - RIGHT
-  - {t: sys, h: toggle}
+  - ''
   - DEL
   - TAB
   - INS
@@ -68,7 +68,7 @@ layers:
   - ;
   - \
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - sys
   - {t: ▽, type: trans}
   - {type: held}
   fun:
@@ -118,6 +118,9 @@ layers:
   - BT CLR ALL
   - BT CLR
   - ''
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
   - ''
   - ''
   - ''
@@ -125,12 +128,9 @@ layers:
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - {t: sys, h: toggle}
-  - ''
-  - ''
-  - ''
+  - {t: BT DISC, h: '0'}
+  - {t: BT DISC, h: '1'}
+  - {t: BT DISC, h: '2'}
   - ''
   - ''
   - ''
@@ -138,6 +138,6 @@ layers:
   - ''
   - ''
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
