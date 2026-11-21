@@ -9,9 +9,9 @@ base_layer {
 
 nav_layer {
   bindings = <
-    &kp ESC       &kp C_VOL_DN  &kp C_MUTE    &kp C_VOL_UP  &tog SYS          &kp PG_UP   &kp HOME    &none       &kp END     &none
+    &kp ESC       &kp C_VOL_DN  &kp C_MUTE    &kp C_VOL_UP  &none             &kp PG_UP   &kp HOME    &none       &kp END     &none
     &sk LGUI      &sk LALT      &sk LCTL      &sk LSHFT     &key_repeat       &kp PG_DN   &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT
-    &none         &kp DEL       &kp TAB       &kp INS       &none             &none       &kp BSPC    &kp TAB     &none       &kp RET
+    &tog SYS      &kp DEL       &kp TAB       &kp INS       &none             &none       &kp BSPC    &kp TAB     &none       &kp RET
                                               &trans        &trans            &trans      &trans
   >;
 };
@@ -38,7 +38,7 @@ sys_layer {
   bindings = <
     &sys_reset    &bt BT_PRV    &out OUT_TOG  &bt BT_NXT    &bootloader       &bootloader &none       &none       &bt BT_CLR_ALL  &bt BT_CLR
     &none         &none         &none         &none         &none             &none       &none       &none       &none           &none
-    &none         &none         &none         &none         &none             &none       &none       &none       &none           &none
+    &tog SYS      &none         &none         &none         &none             &none       &none       &none       &none           &none
                                               &trans        &trans            &trans      &trans
   >;
 };
