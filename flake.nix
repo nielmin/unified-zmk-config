@@ -17,7 +17,7 @@
           ];
         };
 
-        formatter = pkgs.alejandra;
+        formatter = pkgs.nixfmt-rs;
       };
     };
 }
