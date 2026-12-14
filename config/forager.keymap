@@ -8,6 +8,8 @@
 #define SYM  2
 #define FUN  3
 #define SYS  4
+#define G1   5
+#define G2   6
 
 &mt {
   flavor = "hold-preferred";
@@ -39,5 +41,6 @@
   keymap {
     compatible = "zmk,keymap";
     #include "34-keys.dtsi"
+    #include "gaming.dtsi"
 	};
 };
