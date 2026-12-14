@@ -3,7 +3,7 @@ g1_layer {
     &kp TAB       &kp Q         &kp W         &kp E         &kp R             &kp J       &kp Y       &kp O       &kp U       &kp SQT
     &kp LSHFT     &kp A         &kp S         &kp D         &kp F             &kp P       &kp H       &kp A       &kp E       &kp I
     &kp LCTL      &kp Z         &kp X         &kp C         &kp V             &kp K       &kp F       &kp COMMA   &kp DOT     &kp FSLH
-                                              &mo G2        &kp SPACE         &kp RSHFT   &mo SYM
+                                              &mo G2        &kp SPACE         &kp RSHFT   &tog G1
   >;
 };
 
