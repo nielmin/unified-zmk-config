@@ -141,3 +141,39 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  g1: [TAB, Q, W, E, R, J, Y, O, U, '''', LSHFT, A, S, D, F, P, H, A, E, I, LCTL, Z, X, C, V, K, F, ',', ., /, g2, SPACE, RSHFT, sym]
+  g2:
+  - ESC
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - PG UP
+  - HOME
+  - ''
+  - END
+  - ''
+  - LALT
+  - '&KP I'
+  - J
+  - L
+  - P
+  - PG DN
+  - LEFT
+  - DOWN
+  - UP
+  - RIGHT
+  - ''
+  - F2
+  - F3
+  - F4
+  - F5
+  - ''
+  - BSPC
+  - TAB
+  - ''
+  - RET
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}

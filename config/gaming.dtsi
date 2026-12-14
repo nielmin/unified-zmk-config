@@ -10,7 +10,7 @@ g1_layer {
 g2_layer {
   bindings = <
     &kp ESC       &kp N1        &kp N2        &kp N3        &kp N4            &kp PG_UP   &kp HOME    &none       &kp END     &none
-    &kp LALT      &KP I         &kp J         &kp L         &kp P             &kp PG_DN   &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT
+    &kp LALT      &kp I         &kp J         &kp L         &kp P             &kp PG_DN   &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT
     &none         &kp F2        &kp F3        &kp F4        &kp F5            &none       &kp BSPC    &kp TAB     &none       &kp RET
                                               &trans        &trans            &trans      &trans
   >;
