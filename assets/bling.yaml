@@ -6,7 +6,7 @@ layers:
   - VOL DN
   - MUTE
   - VOL UP
-  - ''
+  - {t: g1, h: toggle}
   - PG UP
   - HOME
   - ''
@@ -141,7 +141,41 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  g1: [TAB, Q, W, E, R, J, Y, O, U, '''', LSHFT, A, S, D, F, P, H, A, E, I, LCTL, Z, X, C, V, K, F, ',', ., /, g2, SPACE, RSHFT, sym]
+  g1:
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - J
+  - Y
+  - O
+  - U
+  - ''''
+  - LSHFT
+  - A
+  - S
+  - D
+  - F
+  - P
+  - H
+  - A
+  - E
+  - I
+  - LCTL
+  - Z
+  - X
+  - C
+  - V
+  - K
+  - F
+  - ','
+  - .
+  - /
+  - g2
+  - SPACE
+  - RSHFT
+  - {t: g1, h: toggle}
   g2:
   - ESC
   - '1'
