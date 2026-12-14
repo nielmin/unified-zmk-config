@@ -6,7 +6,7 @@ layers:
   - VOL DN
   - MUTE
   - VOL UP
-  - ''
+  - {t: g1, h: toggle}
   - PG UP
   - HOME
   - ''
@@ -138,6 +138,76 @@ layers:
   - ''
   - ''
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  g1:
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - J
+  - Y
+  - O
+  - U
+  - ''''
+  - LSHFT
+  - A
+  - S
+  - D
+  - F
+  - P
+  - H
+  - A
+  - E
+  - I
+  - LCTL
+  - Z
+  - X
+  - C
+  - V
+  - K
+  - F
+  - ','
+  - .
+  - /
+  - g2
+  - SPACE
+  - RSHFT
+  - {t: g1, h: toggle}
+  g2:
+  - ESC
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - PG UP
+  - HOME
+  - ''
+  - END
+  - ''
+  - LALT
+  - I
+  - J
+  - L
+  - P
+  - PG DN
+  - LEFT
+  - DOWN
+  - UP
+  - RIGHT
+  - ''
+  - F2
+  - F3
+  - F4
+  - F5
+  - ''
+  - BSPC
+  - TAB
+  - ''
+  - RET
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
