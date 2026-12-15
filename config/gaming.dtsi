@@ -1,6 +1,6 @@
 g1_layer {
   bindings = <
-    &kp TAB       &kp Q         &kp W         &kp E         &kp R             &kp J       &kp Y       &kp O       &kp U       &kp SQT
+    &kp TAB       &kp Q         &kp W         &kp E         &kp R             &kp T       &kp Y       &kp U       &kp I       &kp O
     &kp LSHFT     &kp A         &kp S         &kp D         &kp F             &kp P       &kp H       &kp A       &kp E       &kp I
     &kp LCTL      &kp Z         &kp X         &kp C         &kp V             &kp K       &kp F       &kp COMMA   &kp DOT     &kp FSLH
                                               &mo G2        &kp SPACE         &kp RSHFT   &tog G1
@@ -10,7 +10,7 @@ g1_layer {
 g2_layer {
   bindings = <
     &kp ESC       &kp N1        &kp N2        &kp N3        &kp N4            &kp PG_UP   &kp HOME    &none       &kp END     &none
-    &kp LALT      &kp I         &kp J         &kp L         &kp P             &kp PG_DN   &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT
+    &kp LALT      &kp I         &kp J         &kp L         &kp M             &kp PG_DN   &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT
     &none         &kp F2        &kp F3        &kp F4        &kp F5            &none       &kp BSPC    &kp TAB     &none       &kp RET
                                               &trans        &trans            &trans      &trans
   >;
