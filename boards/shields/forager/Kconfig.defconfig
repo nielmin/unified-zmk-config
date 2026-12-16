@@ -1,19 +1,22 @@
-if SHIELD_FORAGER_LEFT
+if SHIELD_FORAGER_DONGLE
 
 config ZMK_KEYBOARD_NAME
-    default "Forager"
+    default "Forager Dongle"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
-config ZMK_STUDIO
+config ZMK_USB
     default y
 
 endif
 
-if SHIELD_FORAGER_LEFT || SHIELD_FORAGER_RIGHT
+if SHIELD_FORAGER_LEFT || SHIELD_FORAGER_RIGHT || SHIELD_FORAGER_DONGLE
 
 config ZMK_SPLIT
+    default y
+
+config ZMK_BLE
     default y
 
 endif
