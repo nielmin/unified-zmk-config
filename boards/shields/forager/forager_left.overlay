@@ -16,3 +16,7 @@
    , <&gpio1 14 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>
    ;
 };
+
+&xiao_serial {
+    status = "disabled";
+};
