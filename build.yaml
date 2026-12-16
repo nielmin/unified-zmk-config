@@ -30,8 +30,8 @@ include:
     shield: forager_right rgbled_adapter
   - board: nice_nano//zmk
     shield: bling_left
-  - board: nice_nano//zmk
-    shield: bling_right
+  ## - board: nice_nano//zmk
+  ##   shield: bling_right
   - board: nice_nano//zmk
     shield: settings_reset
   - board: xiao_ble//zmk

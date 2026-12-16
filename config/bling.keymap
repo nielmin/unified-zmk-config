@@ -3,13 +3,13 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/outputs.h>
 
-#define BASE 0
-#define NAV  1
-#define SYM  2
-#define FUN  3
-#define SYS  4
-#define G1   5
-#define G2   6
+// #define BASE 0
+// #define NAV  1
+// #define SYM  2
+// #define FUN  3
+// #define SYS  4
+#define G1   1
+#define G2   2
 
 &mt {
   flavor = "hold-preferred";
@@ -30,17 +30,17 @@
 
   // #include "combos.dtsi"
 
-  conditional_layers {
-    compatible = "zmk,conditional-layers";
-      tri_layer {
-          if-layers = <NAV SYM>;
-          then-layer = <FUN>;
-      };
-  };
+  // conditional_layers {
+  //   compatible = "zmk,conditional-layers";
+  //     tri_layer {
+  //         if-layers = <NAV SYM>;
+  //         then-layer = <FUN>;
+  //     };
+  // };
 
   keymap {
     compatible = "zmk,keymap";
-    #include "34-keys.dtsi"
+    // #include "34-keys.dtsi"
     #include "gaming.dtsi"
   };
 
