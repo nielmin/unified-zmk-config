@@ -39,14 +39,14 @@ jobs:
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         id: ts
         run: |
-          echo "tag=$(date -u +'%Y.%m.%d-%H%M%S')" >> "$GITHUB_OUTPUT"
+          echo "tag=$(date -u +'%Y%m%d-%H%M%S')" >> "$GITHUB_OUTPUT"
 
       - name: Publish GitHub Release
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ steps.ts.outputs.tag }}
-          name: Firmware ${{ steps.ts.outputs.tag }}
+          name: firmware-${{ steps.ts.outputs.tag }}
           files: firmware/*.uf2
           generate_release_notes: true
           fail_on_unmatched_files: true
