@@ -1,10 +1,52 @@
-name: Build ZMK firmware
-on: [push, pull_request, workflow_dispatch]
+name: Build ZMK firmware (Nix)
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
 
-# TODO: Remove on 06/16/26
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+permissions:
+  contents: write
 
 jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Nix
+        uses: DeterminateSystems/nix-installer-action@main
+
+      - name: Setup Magic Nix Cache
+        uses: DeterminateSystems/magic-nix-cache-action@main
+
+      - name: Build all UF2 firmware
+        run: |
+          nix build .#all-forager-uf2 -L
+          mkdir -p firmware
+          cp -Lf result/*.uf2 firmware/
+          ls -lh firmware/
+
+      - name: Upload firmware artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: firmware
+          path: firmware/*.uf2
+          if-no-files-found: error
+
+      - name: Generate timestamp
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        id: ts
+        run: |
+          echo "tag=$(date -u +'%Y.%m.%d-%H%M%S')" >> "$GITHUB_OUTPUT"
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ steps.ts.outputs.tag }}
+          name: Firmware ${{ steps.ts.outputs.tag }}
+          files: firmware/*.uf2
+          generate_release_notes: true
+          fail_on_unmatched_files: true
