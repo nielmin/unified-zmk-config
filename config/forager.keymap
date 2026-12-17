@@ -41,6 +41,6 @@
   keymap {
     compatible = "zmk,keymap";
     #include "34-keys.dtsi"
-    #include "gaming.dtsi"
+    // #include "gaming.dtsi"
 	};
 };
