@@ -2,7 +2,19 @@ name: Build ZMK firmware (Nix)
 on:
   push:
     branches: ["main"]
+    paths:
+      - "config/**"
+      - "boards/**"
+      - "flake.nix"
+      - "flake.lock"
+      - ".github/workflows/build.yml" # replace with your workflow's exact filename
   pull_request:
+    paths:
+      - "config/**"
+      - "boards/**"
+      - "flake.nix"
+      - "flake.lock"
+      - ".github/workflows/build.yml"
   workflow_dispatch:
 
 permissions:
