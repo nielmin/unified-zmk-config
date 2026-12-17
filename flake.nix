@@ -112,6 +112,7 @@
 
           devShells.default = pkgs.mkShell {
             packages = with pkgs; [
+              keymap-drawer
               protobuf
               (python3.withPackages (python-pkgs: [
                 python-pkgs.keymap-drawer
