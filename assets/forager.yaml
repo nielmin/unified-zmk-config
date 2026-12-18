@@ -22,12 +22,12 @@ layers:
   - DOWN
   - UP
   - RIGHT
-  - {t: sys, h: toggle}
+  - ''
   - DEL
   - TAB
   - INS
   - ''
-  - ''
+  - sys
   - BSPC
   - TAB
   - ''
@@ -127,17 +127,17 @@ layers:
   - ''
   - ''
   - ''
-  - {t: sys, h: toggle}
+  - ''
   - {t: BT DISC, h: '0'}
   - {t: BT DISC, h: '1'}
   - {t: BT DISC, h: '2'}
   - ''
+  - {type: held}
   - ''
   - ''
   - ''
   - ''
-  - ''
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
