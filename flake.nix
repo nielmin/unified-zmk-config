@@ -61,51 +61,43 @@
               cp ${rawBuild}/zmk.uf2 $out/${name}.uf2
             '';
 
-          forager-dongle = mkNamedFirmware {
-            name = "forager_dongle";
-            board = "nice_nano//zmk";
-            shield = "forager_dongle";
-            enableZmkStudio = true;
-          };
-          forager-left = mkNamedFirmware {
-            name = "forager-left";
+          forager-left-xiao = mkNamedFirmware {
+            name = "forager-left-xiao";
             board = "xiao_ble//zmk";
             shield = "forager_left rgbled_adapter";
           };
-          forager-right = mkNamedFirmware {
-            name = "forager-right";
+          forager-right-xiao = mkNamedFirmware {
+            name = "forager-right-xiao";
             board = "xiao_ble//zmk";
             shield = "forager_right rgbled_adapter";
-          };
-          settings-reset-nano = mkNamedFirmware {
-            name = "settings-reset-nano";
-            board = "nice_nano//zmk";
-            shield = "settings_reset";
           };
           settings-reset-xiao = mkNamedFirmware {
             name = "settings-reset-xiao";
             board = "xiao_ble//zmk";
             shield = "settings_reset";
           };
+          settings-reset-nano = mkNamedFirmware {
+            name = "settings-reset-nano";
+            board = "nice_nano//zmk";
+            shield = "settings_reset";
+          };
         in
         {
           packages = {
             inherit
-              forager-dongle
-              forager-left
-              forager-right
-              settings-reset-nano
+              forager-left-xiao
+              forager-right-xiao
               settings-reset-xiao
+              settings-reset-nano
               ;
 
             all-forager-uf2 = pkgs.symlinkJoin {
               name = "forager-firmware-uf2s";
               paths = [
-                forager-dongle
-                forager-left
-                forager-right
-                settings-reset-nano
+                forager-left-xiao
+                forager-right-xiao
                 settings-reset-xiao
+                settings-reset-nano
               ];
             };
           };
